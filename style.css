@@ -1,0 +1,143 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Outfit', 'Poppins', sans-serif;
+
+    /* ✨ NEW BEAUTIFUL GRADIENT */
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+
+    min-height: 100vh;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #f1f5f9;
+}
+
+/* CONTAINER */
+.container {
+    text-align: center;
+
+    /* ✨ GLASS EFFECT */
+    background: rgba(255, 255, 255, 0.06);
+    padding: 40px;
+    border-radius: 24px;
+
+    backdrop-filter: blur(18px);
+
+    box-shadow: 
+        0 10px 40px rgba(0,0,0,0.4),
+        0 0 20px rgba(0, 200, 255, 0.1);
+
+    width: 90%;
+    max-width: 700px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* TEXT */
+h1 {
+    margin-bottom: 20px;
+    font-size: 30px;
+
+    /* ✨ GRADIENT TEXT */
+    background: linear-gradient(90deg, #00dbde, #fc00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 {
+    margin-top: 30px;
+
+    /* ✨ SOFT ACCENT */
+    color: #a5f3fc;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #cbd5f5;
+}
+
+/* IMAGE */
+img {
+    width: 110px;
+    max-width: 100%;
+    border-radius: 50%;
+    margin-bottom: 20px;
+
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+}
+
+/* INPUTS */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+
+    border-radius: 12px;
+    border: none;
+
+    background: rgba(255,255,255,0.08);
+    color: white;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+input:focus {
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 0 10px rgba(0, 200, 255, 0.4);
+}
+
+/* BUTTONS */
+button {
+    padding: 12px 24px;
+    border-radius: 25px;
+    border: none;
+
+    /* ✨ GRADIENT BUTTON */
+    background: linear-gradient(90deg, #00dbde, #fc00ff);
+
+    color: white;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+
+    box-shadow: 0 0 20px rgba(252, 0, 255, 0.6);
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 10px;
+    }
+}
